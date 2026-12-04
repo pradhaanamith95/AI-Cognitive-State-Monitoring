@@ -1,0 +1,148 @@
+{
+ "kadavath2022": {
+  "a": "S. Kadavath et al.",
+  "t": "Language Models (Mostly) Know What They Know",
+  "v": "arXiv preprint arXiv:2207.05221, 2022."
+ },
+ "azaria2023": {
+  "a": "A. Azaria and T. Mitchell",
+  "t": "The Internal State of an LLM Knows When It's Lying",
+  "v": "In: Findings of the Association for Computational Linguistics: EMNLP 2023, pp. 967-976, 2023."
+ },
+ "chen2024inside": {
+  "a": "C. Chen et al.",
+  "t": "INSIDE: LLMs' Internal States Retain the Power of Hallucination Detection",
+  "v": "In: Proc. of International Conf. on Learning Representations, 2024."
+ },
+ "su2024mind": {
+  "a": "W. Su et al.",
+  "t": "Unsupervised Real-Time Hallucination Detection based on the Internal States of Large Language Models",
+  "v": "In: Findings of the Association for Computational Linguistics: ACL 2024, pp. 14379-14391, 2024."
+ },
+ "orgad2024": {
+  "a": "H. Orgad et al.",
+  "t": "LLMs Know More Than They Show: On the Intrinsic Representation of LLM Hallucinations",
+  "v": "arXiv preprint arXiv:2410.02707, 2024."
+ },
+ "zhang2025rm": {
+  "a": "A. Zhang et al.",
+  "t": "Reasoning Models Know When They're Right: Probing Hidden States for Self-Verification",
+  "v": "arXiv preprint arXiv:2504.05419, 2025."
+ },
+ "david2025": {
+  "a": "J. David",
+  "t": "Temporal Predictors of Outcome in Reasoning Language Models",
+  "v": "arXiv preprint arXiv:2511.14773, 2025."
+ },
+ "yuan2026": {
+  "a": "A. Yuan et al.",
+  "t": "Hidden Error Awareness in Chain-of-Thought Reasoning: The Signal Is Diagnostic, Not Causal",
+  "v": "arXiv preprint arXiv:2605.09502, 2026."
+ },
+ "chen2025dhc": {
+  "a": "Z. Chen, W. Hu, and R. Hong",
+  "t": "Deep Hidden Cognition Facilitates Reliable Chain-of-Thought Reasoning",
+  "v": "arXiv preprint arXiv:2507.10007, 2025."
+ },
+ "zhu2026": {
+  "a": "M. Zhu, Y. Liu, and T. Zhu",
+  "t": "Towards Generation-Efficient Uncertainty Estimation in Large Language Models",
+  "v": "arXiv preprint arXiv:2605.06053, 2026."
+ },
+ "farquhar2024": {
+  "a": "S. Farquhar et al.",
+  "t": "Detecting Hallucinations in Large Language Models Using Semantic Entropy",
+  "v": "Nature, Vol. 630, No. 8017, pp. 625-630, 2024."
+ },
+ "kossen2024": {
+  "a": "J. Kossen et al.",
+  "t": "Semantic Entropy Probes: Robust and Cheap Hallucination Detection in LLMs",
+  "v": "arXiv preprint arXiv:2406.15927, 2024."
+ },
+ "rabanser2019": {
+  "a": "S. Rabanser, S. Günnemann, and Z. C. Lipton",
+  "t": "Failing Loudly: An Empirical Study of Methods for Detecting Dataset Shift",
+  "v": "In: Advances in Neural Information Processing Systems, 2019."
+ },
+ "lee2018": {
+  "a": "K. Lee, K. Lee, H. Lee, and J. Shin",
+  "t": "A Simple Unified Framework for Detecting Out-of-Distribution Samples and Adversarial Attacks",
+  "v": "In: Advances in Neural Information Processing Systems, 2018."
+ },
+ "cheng2019": {
+  "a": "C.-H. Cheng, G. Nührenberg, and H. Yasuoka",
+  "t": "Runtime Monitoring Neuron Activation Patterns",
+  "v": "In: Proc. of Design, Automation & Test in Europe Conf. & Exhibition, pp. 300-303, 2019."
+ },
+ "henzinger2020": {
+  "a": "T. A. Henzinger, A. Lukina, and C. Schilling",
+  "t": "Outside the Box: Abstraction-Based Monitoring of Neural Networks",
+  "v": "In: Proc. of European Conf. on Artificial Intelligence, 2020."
+ },
+ "hendrycks2017": {
+  "a": "D. Hendrycks and K. Gimpel",
+  "t": "A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks",
+  "v": "In: Proc. of International Conf. on Learning Representations, 2017."
+ },
+ "guo2017": {
+  "a": "C. Guo, G. Pleiss, Y. Sun, and K. Q. Weinberger",
+  "t": "On Calibration of Modern Neural Networks",
+  "v": "In: Proc. of International Conf. on Machine Learning, 2017."
+ },
+ "adams2007": {
+  "a": "R. P. Adams and D. J. C. MacKay",
+  "t": "Bayesian Online Changepoint Detection",
+  "v": "arXiv preprint arXiv:0710.3742, 2007."
+ },
+ "page1954": {
+  "a": "E. S. Page",
+  "t": "Continuous Inspection Schemes",
+  "v": "Biometrika, Vol. 41, No. 1-2, pp. 100-115, 1954."
+ },
+ "liu2024lost": {
+  "a": "N. F. Liu et al.",
+  "t": "Lost in the Middle: How Language Models Use Long Contexts",
+  "v": "Transactions of the Association for Computational Linguistics, Vol. 12, pp. 157-173, 2024."
+ },
+ "hsieh2024": {
+  "a": "C.-P. Hsieh et al.",
+  "t": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+  "v": "arXiv preprint arXiv:2404.06654, 2024."
+ },
+ "turpin2023": {
+  "a": "M. Turpin et al.",
+  "t": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+  "v": "In: Advances in Neural Information Processing Systems, pp. 74952-74965, 2023."
+ },
+ "holtzman2020": {
+  "a": "A. Holtzman, J. Buys, L. Du, M. Forbes, and Y. Choi",
+  "t": "The Curious Case of Neural Text Degeneration",
+  "v": "In: Proc. of International Conf. on Learning Representations, 2020."
+ },
+ "shumailov2024": {
+  "a": "I. Shumailov et al.",
+  "t": "AI Models Collapse When Trained on Recursively Generated Data",
+  "v": "Nature, Vol. 631, No. 8022, pp. 755-759, 2024."
+ },
+ "scheffer2009": {
+  "a": "M. Scheffer et al.",
+  "t": "Early-Warning Signals for Critical Transitions",
+  "v": "Nature, Vol. 461, pp. 53-59, 2009."
+ },
+ "qwen2024": {
+  "a": "Qwen Team",
+  "t": "Qwen2.5 Technical Report",
+  "v": "arXiv preprint arXiv:2412.15115, 2024."
+ },
+ "efron1993": {
+  "a": "B. Efron and R. J. Tibshirani",
+  "t": "An Introduction to the Bootstrap",
+  "book": true,
+  "v": "Chapman and Hall/CRC, 1994."
+ },
+ "cobbe2021": {
+  "a": "K. Cobbe et al.",
+  "t": "Training Verifiers to Solve Math Word Problems",
+  "v": "arXiv preprint arXiv:2110.14168, 2021."
+ }
+}
